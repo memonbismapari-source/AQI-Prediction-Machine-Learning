@@ -3,6 +3,12 @@
 **Course:** Tools and Techniques for Data Science  
 **Team:** Arzoo Fawad (2604840), Bisma Pari Memon (2604848)
 
+## Live interactive AQI map
+
+**[Open the animated AQI map (January–December 2024)](https://memonbismapari-source.github.io/AQI-Prediction-Machine-Learning/figures/14_interactive_map.html)**
+
+Use the play button or month slider, and hover over a city to see its monthly mean AQI. No download or GitHub account is required. Internet access is needed for the map assets.
+
 ## Overview
 Compare Linear Regression, Decision Tree, Random Forest and Extra Trees on 52,704 hourly AQI records across six cities in 2024. The task is contemporaneous AQI estimation, not future forecasting.
 
